@@ -4,7 +4,7 @@
 
 한국어 한 줄: 가족이 평면도 위에서 마감재·가구·조명을 골라 3D로 미리 보는 한국어 인테리어 스튜디오입니다.
 
-Home Studio is a browser-based 2D/3D interior planner built by a family for planning the interior of their own new apartment. You sketch or import a floor plan, pick real Korean building materials and furniture, light the rooms, and walk through the result in 3D. This repository is a **showcase only** (no source code); the app itself is live at the link above.
+Home Studio is a browser-based 2D/3D interior planner built by a family for planning the interior of their own new apartment. You sketch or import a floor plan, pick real Korean building materials and furniture, light the rooms, and walk through the result in 3D. It is a customized, Korean-localized fork of the MIT-licensed [open3dFloorplan / OpenPlan3D](https://github.com/theLodgeBots/open3dFloorplan) by theLodgeStudio. This repository is a **showcase only** (no source code); the app itself is live at the link above.
 
 | Materials (3D) | Lighting & ceiling |
 |---|---|
